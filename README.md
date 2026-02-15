@@ -1,0 +1,1 @@
+# AI Generated Content Detection\n\nAI Generated Content Detection - Evidence-based systemic critique.\n\nKeywords: ai, generated, content\n\nView full investigation: https://ai-labor-truth.manus.space
